@@ -4,7 +4,7 @@
 
 ### Preparation of sequences
 
-We have already downloaded the complete dataset cds fasta file from the HDVdb (contains Genbank S-HDAg and L-HDAg nucleotide sequences, not available anymore :S) and cleaned it up for this exercise. You can find it in `data/hdv_clean.fna`.
+We have already downloaded the complete dataset cds fasta file from the HDVdb (contains Genbank S-HDAg and L-HDAg nucleotide sequences, but the database is not available anymore :S) and cleaned it up for this exercise. You can find it in `data/hdv_clean.fna`.
 
 **Step 1: First, check the number of sequences and their lengths, what do you observe?**
 
@@ -113,7 +113,9 @@ You can check the number of sequences again to verify.
 
 **Run VirusRecom**
 
-Lastly, VirusRecom requires a **reference_gt_name.txt** that contains the exact headers of our reference genotype sequences as a tablist, this file has been prepared already and is also in `/data. VirusRecom will match against these.
+Lastly, VirusRecom requires a **reference_gt_name.txt** that contains the exact headers of our reference genotype sequences as a tablist, this file has been prepared already and is also in `/data`. VirusRecom will match against these.
+
+Do you remember how to check for the options/flags of a command? How would you do it for VirusRecom?
 
 ```bash
 module load VirusRecom
