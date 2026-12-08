@@ -1,0 +1,9 @@
+gt3_KF786346.1_1	genotype 3
+gt8_AM183330.1_3	genotype 8
+gt2_MZ671233.1_1	genotype 2
+gt5_LT604957.1_1	genotype 5
+gt1_KJ744223.1_2	genotype 1
+gt6_AJ584847.1_2	genotype 6
+gt4_AB118822.1_2	genotype 4
+gt7_MG711711.1	genotype 7
+seq1	seq1
