@@ -102,13 +102,13 @@ https://iqtree.github.io/doc/Tutorial
 This are the commands we will be running, which take like ~40 min each. So grab a coffee :). 
 
 ```bash
-module load IQ-TREE/2.4.0;
+
 
 # Hemagglutinin genes
-sbatch --time=01:00:00 --mem=30G --cpus-per-task=5 --wrap="iqtree2 -s HA_genes_newHead_corrFrame_aln_trimmed.ffn -m GTR+R6 -B 1000 -alrt 1000 -T 5 -pre HA_tree";
+sbatch --time=01:00:00 --mem=30G --cpus-per-task=5 --wrap="module load IQ-TREE/2.4.0; iqtree2 -s HA_genes_newHead_corrFrame_aln_trimmed.ffn -m GTR+R6 -B 1000 -alrt 1000 -T 5 -pre HA_tree";
 
 # Neuraminidase genes
-sbatch --time=01:00:00 --mem=30G --cpus-per-task=5 --wrap="iqtree2 -s NA_genes_newHead_corrFrame_aln_trimmed.ffn -m GTR+R6 -B 1000 -alrt 1000 -T 5 -pre NA_tree";
+sbatch --time=01:00:00 --mem=30G --cpus-per-task=5 --wrap="module load IQ-TREE/2.4.0; iqtree2 -s NA_genes_newHead_corrFrame_aln_trimmed.ffn -m GTR+R6 -B 1000 -alrt 1000 -T 5 -pre NA_tree";
 ```
 
 Here's the breakdown of the command:
