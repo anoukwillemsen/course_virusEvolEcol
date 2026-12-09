@@ -65,7 +65,7 @@ To be able to back-translate with pal2nal we will need the nucleotide sequences 
 
 ```bash
 seqkit seq -n S_HDAg_only.faa | cut -d'|' -f1 > S_HDAg_core_IDs.txt
-seqkit grep -r -f S_HDAg_core_IDs.txt hdv_clean.fna -o hdv_nucleotide_S_HDAg.fna
+seqkit grep -r -f S_HDAg_core_IDs.txt ../course_virusEvolEcol/data/hdv_clean.fna -o hdv_nucleotide_S_HDAg.fna
 ```
 `seq -n` prints only sequence name without `>`
 
