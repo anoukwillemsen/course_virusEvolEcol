@@ -90,7 +90,7 @@ Next align your trimmed protein sequences and run pal2nal (attention: headers mu
 
 ```bash
 mafft --thread 4 --maxiterate 1000 --auto  S_HDAg_only.faa >  S_HDAg_aligned.faa
-perl ../scripts/pal2nal.v14/pal2nal.pl S_HDAg_aligned.faa hdv_nucleotide_S_HDAg.fna -output fasta -codontable 1 > S_HDAg_only.fna
+perl ../scripts/pal2nal.pl S_HDAg_aligned.faa hdv_nucleotide_S_HDAg.fna -output fasta -codontable 1 > S_HDAg_only.fna
 ```
 
 ### Recombination Analysis
